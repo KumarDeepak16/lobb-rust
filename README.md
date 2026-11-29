@@ -9,14 +9,16 @@
   <a href="https://github.com/KumarDeepak16/lobb-rust/releases/latest"><b>Get the latest release</b></a>
   &nbsp;|&nbsp;
   <a href="https://github.com/KumarDeepak16/lobb">Source code</a>
+  &nbsp;|&nbsp;
+  <a href="https://lobb.1619.in">lobb.1619.in</a>
 </p>
 
 ## Install
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 | `Lobb_x.y.z_x64-setup.exe` | When Windows Firewall asks, allow **Private networks** so phones can connect. |
-| macOS 11+ (Apple Silicon and Intel) | `Lobb_x.y.z_universal.dmg` | Drag Lobb to Applications. Not notarized yet: the first time, right-click Lobb and choose **Open**. |
+| Windows 10/11 | `Lobb-Windows-x64-setup.exe` | When Windows Firewall asks, allow **Private networks** so phones can connect. |
+| macOS | coming soon | |
 | Phones and tablets | nothing to install | Scan the QR code shown in Lobb, or open the address and enter the code. |
 
 ## Using it

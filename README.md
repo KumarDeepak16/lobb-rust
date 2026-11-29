@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="docs/icon.png" width="96" height="96" alt="Lobb app icon">
+  <img src="docs/lobb-icon.png" width="120" height="120" alt="Lobb app icon">
 </p>
 
 <h1 align="center">Lobb downloads</h1>
+
+<p align="center">
+  <a href="https://github.com/KumarDeepak16/lobb-rust/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/KumarDeepak16/lobb-rust?label=release&color=2f7bff"></a>
+  <a href="https://github.com/KumarDeepak16/lobb-rust/releases/latest/download/Lobb-Windows-x64-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-2f7bff?logo=windows&logoColor=white"></a>
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-coming%20soon-555?logo=apple&logoColor=white">
+</p>
 
 <p align="center">
   Lob text and files between your laptop and every phone, tablet or PC on the same Wi-Fi.<br>
